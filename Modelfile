@@ -1,0 +1,6 @@
+FROM ./phi_autoparts.gguf
+PARAMETER temperature 0.2
+PARAMETER num_ctx 4096
+TEMPLATE """
+{{ .Prompt }}
+"""
